@@ -1,5 +1,5 @@
 
-# TEAM INTRODUCTION I-07 : M
+# TEAM INTRODUCTION I-07 
 
 |SL.No|Name|Course|Adress|Hobbies|Picture|
 |-----|----|------|------|-------|-------|
